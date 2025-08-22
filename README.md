@@ -31,10 +31,10 @@ This project implements a complete RAG pipeline:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/rag_chatbot.git
+   git clone https://github.com/beyzanurulu/rag_chatbot.git
    cd rag_chatbot
    ```
-   > **Note:** Replace `YOUR_USERNAME` with your actual GitHub username
+
 
 2. **Set up environment**
    ```bash
@@ -157,5 +157,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Made with ❤️ for document-based AI conversations**
+
 
 
